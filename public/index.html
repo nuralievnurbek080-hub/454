@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mirror App</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Дублирование экрана телефона на планшет</h1>
+        <p>Откройте нужный режим на каждом устройстве и используйте одинаковый Session ID.</p>
+        <div class="row">
+          <a href="/phone.html"><button>Режим телефона</button></a>
+          <a href="/tablet.html"><button>Режим планшета</button></a>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Как это работает</h2>
+        <ol>
+          <li>Телефон выбирает Session ID и начинает трансляцию (экран или камера).</li>
+          <li>Планшет подключается к тому же Session ID и получает видео.</li>
+          <li>Клики и касания на планшете отправляются обратно на телефон как управляющие события.</li>
+        </ol>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,10 @@
+{
+  "name": "phone-tablet-mirror",
+  "version": "1.0.0",
+  "description": "Web app to mirror a phone screen to a tablet and send control events",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  }
+}
