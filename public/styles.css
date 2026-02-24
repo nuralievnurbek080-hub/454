@@ -1,0 +1,74 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #111827;
+  color: #f9fafb;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.card {
+  background: #1f2937;
+  border: 1px solid #374151;
+  border-radius: 16px;
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+h1, h2 {
+  margin-top: 0;
+}
+
+input, button, select {
+  border-radius: 10px;
+  border: 1px solid #4b5563;
+  background: #111827;
+  color: #f9fafb;
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+button {
+  background: #2563eb;
+  border: none;
+  cursor: pointer;
+}
+
+button:disabled {
+  background: #4b5563;
+  cursor: not-allowed;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+
+video {
+  width: 100%;
+  max-height: 70vh;
+  border-radius: 14px;
+  background: black;
+}
+
+.status {
+  color: #60a5fa;
+  font-weight: 600;
+}
+
+.log {
+  white-space: pre-wrap;
+  font-family: ui-monospace, Menlo, Monaco, monospace;
+  font-size: 13px;
+  color: #93c5fd;
+}

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mirror App — Планшет</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Планшет</h1>
+        <p class="status" id="status">Ожидание подключения...</p>
+        <div class="row">
+          <input id="sessionId" value="demo-room" />
+          <button id="connectBtn">Подключиться</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Трансляция с телефона</h2>
+        <video id="remoteVideo" autoplay playsinline></video>
+      </section>
+
+      <section class="card">
+        <h2>Управление</h2>
+        <p>Кликайте по видео или перетаскивайте палец/мышь — события отправятся на телефон.</p>
+        <div class="row">
+          <button id="tapBtn">Tap по центру</button>
+          <button id="swipeBtn">Swipe слева направо</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="/tablet.js"></script>
+  </body>
+</html>

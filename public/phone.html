@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mirror App — Телефон</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <section class="card">
+        <h1>Телефон</h1>
+        <p class="status" id="status">Ожидание подключения...</p>
+        <div class="row">
+          <input id="sessionId" value="demo-room" />
+          <select id="streamType">
+            <option value="display">Экран (getDisplayMedia)</option>
+            <option value="camera">Камера (getUserMedia)</option>
+          </select>
+          <button id="connectBtn">Запустить трансляцию</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Локальный превью</h2>
+        <video id="localVideo" autoplay muted playsinline></video>
+      </section>
+
+      <section class="card">
+        <h2>Входящие события управления</h2>
+        <div class="log" id="eventLog">Нет событий...</div>
+      </section>
+    </main>
+
+    <script src="/phone.js"></script>
+  </body>
+</html>
